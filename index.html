@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Andy Smithwick | Data Scientist II &amp; Researcher</title>
   <meta name="description" content="Andy Smithwick - Data Scientist II at Edwards Lifesciences and UC San Diego M.S. Computer Science graduate specializing in AI, machine learning, NLP, and healthcare technology.">
-  <meta name="keywords" content="Andy Smithwick, Data Scientist II, Edwards Lifesciences, AWS Bedrock, Healthcare Analytics, Medical AI, UC San Diego, Machine Learning, NLP, Portfolio">
+  <meta name="keywords" content="Andy Smithwick, Data Scientist II, Edwards Lifesciences, AWS Bedrock, AWS Textract, Claude, PyMuPDF, TypeScript, Human-in-the-Loop AI, Healthcare Analytics, Medical AI, UC San Diego, Machine Learning, NLP, LLMs, Portfolio">
   <meta name="author" content="Andy Smithwick">
   
   <!-- Open Graph / Facebook -->
@@ -56,21 +56,21 @@
         "@type": "Organization",
         "name": "Edwards Lifesciences",
         "description": "Data Scientist II"
-      },
-      {
-        "@type": "Organization", 
-        "name": "UC San Diego",
-        "description": "Teaching Assistant & Residential Assistant"
       }
     ],
     "knowsAbout": [
       "Data Science",
       "Natural Language Processing",
+      "Large Language Models",
+      "Human-in-the-Loop AI",
+      "AWS Bedrock",
+      "AWS Textract",
       "Healthcare Analytics",
       "Machine Learning",
       "Clinical Data Mining",
       "Medical Device Analytics",
       "Python",
+      "TypeScript",
       "Text Mining",
       "Healthcare AI",
       "Web Development"
@@ -131,8 +131,8 @@
       <h2>About Me</h2>
       <div class="about-content">
         <p>I'm a Data Scientist II at Edwards Lifesciences and a UC San Diego M.S. Computer Science graduate specializing in AI and machine learning. My work spans machine learning, NLP research, web development, and data visualization, with a focus on building impactful solutions for the medical device industry.</p>
-        <p>I develop AI-driven solutions for healthcare and medical device analytics, including multimodal document extraction and human-in-the-loop validation workflows. I also enjoy teaching, contributing to open source, and researching how technology can better serve people.</p>
-        <p>My previous experience includes VR data visualization work with the Qualcomm Institute, UI development and accessibility work at Cornerstone OnDemand, full-stack development for ACM UCSD's membership portal serving 6,000+ users, and research resulting in publications at IEEE ISTAS, Computing in Cardiology, ITiCSE, and ASSETS.</p>
+        <p>I develop AI-driven solutions for healthcare and medical device analytics, including multimodal document analysis and human-in-the-loop review workflows. I also enjoy teaching, contributing to open source, and researching how technology can better serve people.</p>
+        <p>My previous experience includes VR data visualization work with the Qualcomm Institute, UI development and accessibility work at Cornerstone OnDemand serving 6,000+ organizations, full-stack development for ACM UCSD's membership portal serving 2,000+ members, and research resulting in publications at ICSE, IEEE ISTAS, Computing in Cardiology, ITiCSE, and ASSETS.</p>
         <p>I thrive in interdisciplinary teams, combining technical expertise with a collaborative mindset, and I'm always eager to tackle new challenges in emerging technologies.</p>
       </div>
     </div>
@@ -146,16 +146,44 @@
         <h3>Data Scientist II · Edwards Lifesciences</h3>
         <p class="timeline">June 2026 – Present</p>
         <ul>
-          <li>Deployed a TypeScript website on AWS EC2 and S3 with AWS Bedrock, using LLMs and multimodal AI models to extract key information from approximately 5,000 documents per year.</li>
+          <li>Collaborated with non-technical stakeholders to replace manual document review with a TypeScript and AWS (EC2, S3, Textract, Bedrock) human-in-the-loop platform that identifies target information across tens of thousands of pages annually for user-approved actions, achieving an estimated ~80% reduction in per-document review time.</li>
+          <li>Routed multimodal inputs (extracted text, coordinates, and page screenshots) across Claude models (Opus, Sonnet, Haiku) by task complexity, using tool-use schema validation with backup retry and deterministic PyMuPDF edits so the LLM never manipulates raw PDF bytes.</li>
+          <li>Develop guardrails and custom tooling for a generative AI conversational chatbot supporting internal web workflows.</li>
         </ul>
       </div>
       <div class="experience-card">
         <h3>Data Science / NLP Intern &amp; Contractor · Edwards Lifesciences</h3>
-        <p class="timeline">Previous experience</p>
+        <p class="timeline">June 2025 – June 2026</p>
         <ul>
           <li>Developed a Python Streamlit portal for human validation of AI pipeline output and label reuse.</li>
           <li>Trained Random Forest models for feature ranking and contributed to XGBoost experiments on ECG-derived features.</li>
-          <li>Fine-tuned masked autoencoder vision transformers (ViT) for disease classification.</li>
+          <li>Fine-tuned masked autoencoder vision transformers (ViT) for disease classification, leading to a second-author paper accepted at Computing in Cardiology (CinC) 2025.</li>
+        </ul>
+      </div>
+      <div class="experience-card">
+        <h3>Artificial Intelligence Intern · Qualcomm Institute</h3>
+        <p class="timeline">January 2024 – June 2025</p>
+        <ul>
+          <li>Set up QLoRA fine-tuning for Llama3 using LlamaFactory to enable training on local desktops.</li>
+          <li>Led a 6-person team and developed a model-slicing system and UI for voxel-based representation of the solar wind in Unreal Engine 5.</li>
+        </ul>
+      </div>
+      <div class="experience-card">
+        <h3>Artificial Intelligence Intern · Ujima Security and Privacy Research Group</h3>
+        <p class="timeline">September 2023 – August 2024</p>
+        <ul>
+          <li>Wrote Python scripts using Pandas, Matplotlib, and Gensim (NLP) for a first-author IEEE ISTAS 2024 paper on online game safety.</li>
+          <li>Utilized prompt engineering with GPT-3.5 to identify key events in news articles and documented the codebase for project handoff.</li>
+          <li>Wrote error-analysis scripts for BeautifulSoup and Selenium web scraping analyzing US privacy education.</li>
+        </ul>
+      </div>
+      <div class="experience-card">
+        <h3>Full Stack Engineer Intern · Cornerstone OnDemand</h3>
+        <p class="timeline">February 2023 – April 2023</p>
+        <ul>
+          <li>Created HTTP REST and GraphQL API endpoints with C# .NET and NHibernate ORM for SQL CRUD category operations.</li>
+          <li>Used XUnit and Jest for testing, Jira for Agile, and Domain-Driven Design to align technical logic with business requirements.</li>
+          <li>Developed category editing and deletion features using React, Apollo, TypeScript, and Styled Components serving 6,000+ organizations.</li>
         </ul>
       </div>
     </div>
@@ -181,9 +209,9 @@
         <!-- Project 1 -->
         <div class="project-card">
           <h3>Medical Device Data Analytics Platform</h3>
-          <p>Developing AI and data science solutions at Edwards Lifesciences for analyzing medical device performance data and patient outcomes, including multimodal document extraction and predictive modeling.</p>
+          <p>Developing AI and data science solutions at Edwards Lifesciences for analyzing medical device performance data and patient outcomes, including multimodal document analysis, human-in-the-loop review workflows, and predictive modeling.</p>
           <div class="project-tags">
-            <span>Python</span><span>NLP</span><span>Machine Learning</span><span>Healthcare Analytics</span>
+            <span>TypeScript</span><span>AWS Bedrock</span><span>AWS Textract</span><span>PyMuPDF</span><span>Human-in-the-Loop</span>
           </div>
           <span class="project-status">Current Role</span>
         </div>
@@ -212,14 +240,14 @@
           <div class="project-tags">
             <span>Mobile Development</span><span>Game Design</span><span>App Store</span>
           </div>
-          <a href="#" target="_blank" rel="noopener" class="project-link">App Store</a>
+          <a href="https://apps.apple.com/us/app/andys-donuts/id1551910340" target="_blank" rel="noopener" class="project-link">App Store</a>
         </div>
         <!-- Project 5 -->
         <div class="project-card">
           <h3>Metahuman Avatars with Fine-tuned Llama3</h3>
-          <p>Advanced AI avatar system combining visual metahuman technology with a fine-tuned Llama3 language model for natural conversation and interaction.</p>
+          <p>AI avatar system combining Unreal Engine 5 MetaHumans with a Llama3 language model fine-tuned using QLoRA and LlamaFactory for natural conversation and local desktop training.</p>
           <div class="project-tags">
-            <span>AI/ML</span><span>Llama3</span><span>Metahuman</span><span>Computer Vision</span>
+            <span>Llama3</span><span>QLoRA</span><span>LlamaFactory</span><span>Metahuman</span><span>Unreal Engine 5</span>
           </div>
           <span class="project-status">Research Project</span>
         </div>
@@ -310,6 +338,11 @@
     <div class="container">
       <h2>Research &amp; Publications</h2>
       <div class="publication-card">
+        <p><strong>The Impact of Oral Exams and Asynchronous Video Exams on Students' AI Use, Cognitive Engagement, and Test Anxiety</strong><br>
+        <span>Andrew Smithwick, William Griswold, Gerald Soosairaj, Leo Porter, Anshul Shah</span><br>
+        <span>2027 IEEE/ACM 49th International Conference on Software Engineering — SEET Track (ICSE '27, accepted — to appear)</span></p>
+      </div>
+      <div class="publication-card">
         <p><strong>"Parent seeking Roblox Safety Help": Comparing Parental Roblox Concerns to Roblox Offerings</strong><br>
         <span>A. Smithwick, et al.</span><br>
         <span>2024 IEEE International Symposium on Technology and Society (ISTAS)</span></p>
@@ -323,13 +356,15 @@
       </div>
       <div class="publication-card">
         <p><strong>Using Peer Code Reviews to Scale a Brownfield Software Engineering Course</strong><br>
-        <span>Third author</span><br>
+        <span>Anshul Shah, Thomas Rexin, Andrew Smithwick, Almog Bar-Yossef, Joshua Kave, William G. Griswold, Adalbert Gerald Soosai Raj</span><br>
         <span>2026 ACM Conference on Innovation and Technology in Computer Science Education (ITiCSE '26)</span></p>
+        <a href="https://doi.org/10.1145/3803400.3809371" target="_blank" rel="noopener" class="btn btn-accent">View Publication</a>
       </div>
       <div class="publication-card">
         <p><strong>Everyday Technology Practices of Adults with ADHD: Insights for Assistive Technology Design</strong><br>
-        <span>Second author</span><br>
-        <span>2026 ACM Symposium on Accessible Computing (ASSETS '26)</span></p>
+        <span>Taggert D. Smith, Andy Smithwick, Oishani Bandopadhyay, Imani N. S. Munyaka</span><br>
+        <span>2026 ACM SIGACCESS Conference on Computers and Accessibility (ASSETS '26)</span></p>
+        <a href="https://doi.org/10.1145/3797867.3829014" target="_blank" rel="noopener" class="btn btn-accent">View Publication</a>
       </div>
     </div>
   </section>
@@ -356,6 +391,7 @@
         </div>
         <div class="experience-card">
           <h3>Residential Assistant · UC San Diego</h3>
+          <p class="timeline">August 2023 – June 2026</p>
           <ul>
             <li>Selected as 1 of 15 from more than 1,000 applicants.</li>
             <li>Managed a $10,500 budget across 30+ community events.</li>
@@ -370,8 +406,9 @@
     <div class="container">
       <h2>Technical Skills &amp; Tools</h2>
       <div class="skills-list">
-        <span>Python</span><span>TypeScript</span><span>Machine Learning</span><span>NLP</span><span>LLMs</span><span>Computer Vision</span>
-        <span>AWS EC2</span><span>AWS S3</span><span>AWS Bedrock</span><span>boto3</span><span>PyMuPDF</span><span>Streamlit</span>
+        <span>Python</span><span>TypeScript</span><span>Machine Learning</span><span>NLP</span><span>LLMs</span><span>Claude</span><span>Tool Use</span><span>Computer Vision</span>
+        <span>AWS EC2</span><span>AWS S3</span><span>AWS Textract</span><span>AWS Bedrock</span><span>boto3</span><span>PyMuPDF</span><span>QLoRA</span><span>LlamaFactory</span>
+        <span>Pandas</span><span>Streamlit</span><span>REST / GraphQL</span><span>React</span><span>Next.js</span><span>C# .NET</span><span>Git</span>
         <span>AstroJS</span><span>Coolify</span><span>Tailwind CSS</span><span>Random Forest</span><span>XGBoost</span><span>Vision Transformers</span>
       </div>
     </div>
